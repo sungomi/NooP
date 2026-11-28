@@ -8,11 +8,12 @@
 iPhone을 **무선 마우스 · 키보드 · 원격 미니 모니터**로 사용하는 경량 로컬 + 원격 제어 앱입니다.  
 같은 Wi-Fi에서는 자동으로 초고속 연결되고, Wi-Fi가 없을 때는 **Bluetooth LE**, 외부(LTE/5G/외부 Wi-Fi)에서는 별도 VPN이나 포트포워딩 없이 **6자리 원격 코드(1회성 연결 / 쌍방 영구 기기 등록)**로 **종단간 암호화(E2EE)**되어 바로 연결됩니다.
 
-> **다운로드 (`v1.2.1`)**: [최신 버전 다운로드 바로가기](https://github.com/sungomi/NooP/releases/latest)  
+> **다운로드 (`v1.2.2`)**: [최신 버전 다운로드 바로가기](https://github.com/sungomi/NooP/releases/latest)  
 > - **Mac (`NooP`)**: `NooP.dmg` *(macOS 13.0+ · Apple Silicon `arm64`)*  
 > - **Windows (`NooP for pc`)**: `NooP-Setup.exe` *(Windows 10/11 64비트 · 언인스톨러 포함)*  
 > - **iPhone (`NooP`)**: **App Store 출시 예정** *(iOS 16.0+ · Coming Soon)*  
 > - **무결성 검증**: 릴리스에 `SHA256SUMS` 및 SSH 서명(`SHA256SUMS.sig`)을 함께 제공합니다.
+>   - 공개키: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDGmV/oRlloOqmkemQ9azSrhuahmIzxIu4HrfUxQvTZG sungomi git signing`
 
 ---
 
