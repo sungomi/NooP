@@ -84,8 +84,10 @@ iPhone 하나로 Mac·Windows PC를 조작하세요. **마우스, 키보드, 화
 
 **Mac**
 1. `NooP.dmg`를 열고 `NooP`를 `응용 프로그램` 폴더로 끌어 놓습니다.
-2. 처음 열 때 경고가 뜨면 앱을 **오른쪽 클릭 → `열기`** 합니다.
+2. 처음 열 때 경고가 뜨면 창을 닫고 `시스템 설정 → 개인정보 보호 및 보안` 아래쪽에서 **`그래도 열기`** 를 누릅니다.
 3. `시스템 설정 → 개인정보 보호 및 보안`에서 **손쉬운 사용**과 **화면 녹음** 권한을 켭니다.
+
+이전 버전에서 바꿨다면 권한 목록에 있던 예전 NooP를 지우고 다시 켠 뒤, 기기를 다시 등록하세요.
 
 **Windows**
 1. `NooP-Setup.exe`를 실행합니다. 방화벽과 자동 실행은 알아서 설정됩니다.
@@ -115,8 +117,9 @@ App Store 출시 후 설치하고, 목록에 뜬 PC를 누르면 끝입니다.
 ```bash
 echo 'sungomi ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDGmV/oRlloOqmkemQ9azSrhuahmIzxIu4HrfUxQvTZG' > allowed_signers
 ssh-keygen -Y verify -f allowed_signers -I sungomi -n file -s SHA256SUMS.sig < SHA256SUMS
-shasum -a 256 -c SHA256SUMS --ignore-missing
 ```
+
+Mac 파일은 v1.3.0부터 따로 확인합니다: `shasum -a 256 -c NooP.dmg.sha256`
 
 Windows에서는 `Get-FileHash NooP-Setup.exe` 결과를 `SHA256SUMS`의 값과 비교하세요.
 </details>
